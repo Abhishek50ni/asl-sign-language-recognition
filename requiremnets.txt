@@ -1,6 +1,7 @@
 tensorflow==2.19.0
 streamlit
 pillow
+keras
 numpy
 opencv-python-headless
 scikit-learn

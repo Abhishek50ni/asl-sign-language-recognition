@@ -33,7 +33,7 @@ CONFIDENCE_THRESHOLD = 0.70
 # cache_resource keeps model in memory across reruns
 # without this, model reloads on every interaction (very slow)
 def load_model_cached():
-    from tensorflow.keras.models import load_model
+    from keras.models import load_model
     model = load_model(MODEL_PATH)
     return model
 
